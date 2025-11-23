@@ -35,7 +35,7 @@ A comprehensive DJ playlist management system built with React, featuring smart 
 
 1. **Clone the repository**
 ```bash
-   git clone https://github.com/YOUR_USERNAME/dj-playlist-system.git
+   git clone https://github.com/jessica-po/dj-playlist-system.git
    cd dj-playlist-system
 ```
 
